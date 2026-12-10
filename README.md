@@ -1,5 +1,5 @@
 Developed By:
-Name - Dibyajeet Pradhan  
+  Name - Dibyajeet Pradhan  
  registration no. - 2301020525
   mail_id - 2301020525@cgu-odisha.ac.in
 
