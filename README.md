@@ -77,32 +77,6 @@ build process and ensuring consistency across projects. The key dependencies inc
 * **OpenWeatherMap API**: Provides weather data for the app.
 * **Compose Type-Safe Navigation**: Type-safe navigation for enhanced reliability and developer experience.
 
-## Setup and Installation
-
-### Prerequisites
-- Kotlin **2.0.20** or later
-- OpenWeatherMap API key
-
-### Installation Steps
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/BotsheloRamela/Kotlin-Basic-Weather-App
-   cd BasicWeatherApp
-   ```
-2. Open the project in Android Studio:
-    - Launch Android Studio.
-    - Select "Open an existing project" and navigate to the cloned repository.
-
-3. Add your OpenWeatherMap API key:
-    - Create a file named `local.properties` in the root directory of the project.
-    - Add the following line:
-        ```properties
-        API_KEY=your_api_key
-        ```
-4. Build and run the project:
-    - Sync the Gradle files.
-    - Build the project and run it on your emulator or connected device.
-
 ## Testing
 
 ### Unit Testing
