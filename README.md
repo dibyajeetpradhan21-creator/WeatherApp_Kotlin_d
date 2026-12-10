@@ -1,3 +1,8 @@
+Developed By:
+Name - Dibyajeet Pradhan 
+registration no. - 2301020525
+mail_id - 2301020525@cgu-odisha.ac.in
+
 # BasicWeatherApp
 
 Welcome to **BasicWeatherApp**, a simple yet robust weather application built using Kotlin. This project 
